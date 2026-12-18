@@ -57,3 +57,13 @@ for r in rows[:5]:
 - Website: https://kilowattlamps.com
 - Technical RFQ / Cross-Reference Check: https://kilowattlamps.com/quote
 - Direct Email: `sales@kilowattlamps.com`
+
+
+## Latest Interactive Tools & Reference Guides (v1.1.0)
+
+- **Live HTML Reference Portal**: https://forestgolden.github.io/high-power-lamp-cross-reference/
+- **Open 313-Model Interactive OEM Lamp Matcher & Export Packing Estimator**: https://kilowattlamps.com/cross-reference
+- [Interactive 313-Model OEM Cross-Reference & Air-Freight Packing Estimator](https://kilowattlamps.com/cross-reference) — Filter Xenon, Mercury HBO, and UV Exposure replacements live and estimate export gross weight.
+- [Xenon, Mercury & UV Lamp HS Codes & Air-Freight Customs Guide](https://kilowattlamps.com/guides/xenon-mercury-uv-lamp-hs-code-air-freight-customs-guide) — HS 8539.49 / 8539.41 / 8539.39 customs clearance, COO/MTC/COC & pressurized shipping checklist.
+- [ORC HHL & Theimer Violux UV Exposure Lamp Replacement Guide](https://kilowattlamps.com/guides/orc-hhl-theimer-violux-uv-exposure-lamp-replacement-guide) — Suffix decoding (B-FL-N vs C-FS), Fe/Ga/Hg doping spectra, and base-pin verification.
+- [Solar Simulator Xenon Short-Arc Lamp Selection Guide](https://kilowattlamps.com/guides/solar-simulator-xenon-lamps) — AM1.5G spectral matching and arc stability for PV testing.
